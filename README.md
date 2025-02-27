@@ -33,7 +33,7 @@ Please contact us!
 
 Thank you!
 
-* team member name and email
+* João Pedro Sousa, up202304607@up.pt
 * team member name and email
 * team member name and email
 * team member name and email
@@ -89,6 +89,23 @@ Take a look at the following links to learn some techniques:
 ## Requirements
 
 ### User Stories
+
+1. As a student, I want to be able to access various notes regarding important subjects so that I can study and review key concepts quickly.
+
+2. As a student, I want to be able to share my notes with a community so that I can help others to improve their studies.
+
+3. As a student, I want to be able to comment and change ideas about other student's notes so that I can improve the overall quality of the notes.
+
+4. As a student, I want to be able to discuss several studying topics so that I can clarify my doubts regarding specific subjects. 
+
+5. As a student, I want to be able to evaluate other students work so that I can filter and compare the different notes and discussions on the app.
+
+6. As a student, I want to be able to have a profile with relevant info, so that I can not only have other people check my profile and the notes I published but also access other people's profiles and do the same.
+
+7. As a student, I want to be able to save my favorites notes so that I can access them more easily.
+
+
+
 <!-- 
 In this section, you should describe all kinds of requirements for your module: functional and non-functional requirements.
 
