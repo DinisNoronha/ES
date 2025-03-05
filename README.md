@@ -34,7 +34,7 @@ Please contact us!
 Thank you!
 
 * João Pedro Sousa, up202304607@up.pt
-* team member name and email
+* Afonso Caetano, up202303614@up.pt
 * team member name and email
 * team member name and email
 * team member name and email
