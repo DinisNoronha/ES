@@ -36,7 +36,7 @@ Thank you!
 * João Pedro Sousa, up202304607@up.pt
 * Afonso Caetano, up202303614@up.pt
 * Gonçalo Ferreira, up202304562@up.pt
-* team member name and email
+* Daniel Marques, up202306365@up.pt
 * team member name and email
 
 ---
@@ -91,6 +91,31 @@ Take a look at the following links to learn some techniques:
 ### User Stories
 
 1. As a student, I want to be able to access various notes regarding important subjects so that I can study and review key concepts quickly.
+
+Feature: Acess Study Notes
+
+Scenario: Selecting a university on first use
+    Given I am a student opening the app for the first time
+    When I navigate to the “University” section
+    And I select a specific university
+    Then my selection should be saved
+    And I should not be asked to choose a university again unless I change it in the settings
+
+Scenario: Viewing available courses
+    Given I am a student
+    And I have already selected my university
+    When I navigate to the “Courses” section
+    And I select a specific course
+    Then I should be able to see a list of every subject of that course
+
+Scenario: Viewing available notes for a subject
+    Given I am a student 
+    And I have already selected my university
+    When I navigate to the "Subjects" section
+    And I select a specific subject
+    Then I should see a list of notes related to that subject
+    And each note should display its title
+    And I should be able to open a note to view its full content
 
 2. As a student, I want to be able to share my notes with a community so that I can help others to improve their studies.
 
