@@ -117,6 +117,8 @@ Scenario: Viewing available notes for a subject
     And each note should display its title
     And I should be able to open a note to view its full content
 
+Must have feature, with an estimated effort of 8 points.
+
 2. As a student, I want to be able to share my notes with a community so that I can help others to improve their studies.
 
 3. As a student, I want to be able to comment and change ideas about other student's notes so that I can improve the overall quality of the notes.
