@@ -70,6 +70,15 @@ To learn more about how to write a good product vision, please see:
 
 
 ### Features and Assumptions
+
+* Study Notes Access- A comprehensive library of study notes, enabling students to find and review materials for their courses and subjects.
+* Course and Subject Navigation - Allowing students to specify their interests and have easy access to the desired study materials.
+* Community Note Sharing - Empowering students to contribute their own materials and support the learning of their peers.
+* Commenting and Discussion on Notes - Providing students with a space to exchange ideas, ask questions, and improve shared content.
+* Discussion Forums for Subjects - Enabling students to engage in specific topic conversations and clarify doubts with the community.
+* Peer Rating of Notes - Helping students identify high-quality content and promote valuable contributions within the platform.
+* User Profiles - Displaying each student’s shared notes, ratings, and participation.
+* Favorite Notes Bookmarking - Allowing students to save important notes for quick and easy future access.
 <!-- 
 Indicate an  initial/tentative list of high-level features - high-level capabilities or desired services of the system that are necessary to deliver benefits to the users.
  - Feature XPTO - a few words to briefly describe the feature
