@@ -47,6 +47,8 @@ Business modeling in software development involves defining the product's vision
 
 ### Product Vision
 
+OpenClass is a collaborative, user-friendly space where students can connect, share insights, and collectively build a rich repository of study materials. Our platform helps students share study materials, clarify doubts, and evaluate contributions, creating a supportive academic community that values peer communication, sharing and continuous improvement.
+
 <!-- 
 Start by defining a clear and concise vision for your app, to help members of the team, contributors, and users into focusing their often disparate views into a concise, visual, and short textual form. 
 
