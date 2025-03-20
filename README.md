@@ -102,47 +102,7 @@ Take a look at the following links to learn some techniques:
 
 ### User Stories
 
-1. As a student, I want to be able to access various notes regarding important subjects so that I can study and review key concepts quickly.
-
-Feature: Acess Study Notes
-
-Scenario: Selecting a university on first use
-    Given I am a student opening the app for the first time
-    When I navigate to the “University” section
-    And I select a specific university
-    Then my selection should be saved
-    And I should not be asked to choose a university again unless I change it in the settings
-
-Scenario: Viewing available courses
-    Given I am a student
-    And I have already selected my university
-    When I navigate to the “Courses” section
-    And I select a specific course
-    Then I should be able to see a list of every subject of that course
-
-Scenario: Viewing available notes for a subject
-    Given I am a student 
-    And I have already selected my university
-    When I navigate to the "Subjects" section
-    And I select a specific subject
-    Then I should see a list of notes related to that subject
-    And each note should display its title
-    And I should be able to open a note to view its full content
-
-Must have feature, with an estimated effort of 8 points.
-
-2. As a student, I want to be able to share my notes with a community so that I can help others to improve their studies.
-
-3. As a student, I want to be able to comment and change ideas about other student's notes so that I can improve the overall quality of the notes.
-
-4. As a student, I want to be able to discuss several studying topics so that I can clarify my doubts regarding specific subjects. 
-
-5. As a student, I want to be able to evaluate other students work so that I can filter and compare the different notes and discussions on the app.
-
-6. As a student, I want to be able to have a profile with relevant info, so that I can not only have other people check my profile and the notes I published but also access other people's profiles and do the same.
-
-7. As a student, I want to be able to save my favorites notes so that I can access them more easily.
-
+https://github.com/orgs/LEIC-ES-2024-25/projects/52
 
 
 <!-- 
