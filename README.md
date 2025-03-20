@@ -195,7 +195,7 @@ Example of _UML deployment diagram_ showing a _deployment view_ of the Eletronic
 -->
 
 <p align="center">
-<img src="PhysicalArchitecture.png">
+<img src="images/PhysicalArchitecture.png" alt="Physical Architecture">
 </p>
 
 
