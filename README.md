@@ -145,14 +145,14 @@ Example:
 </p>
 -->
 
-- **Student**: Represents a FEUP student with a unique number, name, email, and password. Students can create notes, participate in discussions, and interact with comments.
-- **Course**: Represents an academic course at the university, identified by an acronym and full name. Each course contains multiple subjects.
-- **Subject**: Represents a subject within a course, identified by a unique ID and name. Subjects group related study notes and discussions.
+- **Student**: Represents a FEUP student who can create notes, participate in discussions, and interact with comments.
+- **Course**: Represents an academic course at the university. Each course contains multiple subjects.
+- **Subject**: Represents a subject within a course. Subjects group related study notes and discussions.
 - **Note**: Represents a study note authored by a student, linked to a subject. Notes can receive comments, ratings, and discussions.
 - **Comment**: Represents a comment made on a note or within a discussion, linked to a student. Comments allow students to provide feedback, ask questions, or contribute to discussions.
-- **Discussion**: A forum-like feature where students discuss topics related to study notes or general subject doubts. Discussions contain multiple comments and can also be rated.
-- **Rating**: Represents an evaluation of a note, comment, or discussion by a student, storing a score. This allows users to assess the quality and relevance of content.
-- **Favorite**: Represents a many-to-many relationship between students and notes, allowing students to bookmark notes for easy access.
+- **Discussion**: A forum-like feature where students discuss topics related to study notes or general subject doubts. Discussions contain multiple comments.
+- **Rating**: Represents an evaluation of a note or discussion by a student, storing a score. This allows users to assess the quality and relevance of content.
+- **Favorite**: Allows students to bookmark notes for easy access.
 
 <p align="center" justify="center">
   <img src="images/DomainModel.png" alt="Domain Model">
