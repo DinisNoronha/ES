@@ -38,7 +38,7 @@ Thank you!
 * Gonçalo Ferreira, up202304562@up.pt
 * Daniel Marques, up202306365@up.pt
 * Dinis Noronha, up202306120@up.pt
-* team member name and email
+* Emilie Kernivinen, up202306154@up.pt
 
 ---
 ## Business Modelling
