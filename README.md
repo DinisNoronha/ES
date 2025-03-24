@@ -181,7 +181,13 @@ Example of _UML package diagram_ showing a _logical view_ of the Eletronic Ticke
 
 ![LogicalView](https://user-images.githubusercontent.com/9655877/160585416-b1278ad7-18d7-463c-b8c6-afa4f7ac7639.png)
 -->
-![Class Diagram ES-Logical Architecture drawio (1)](https://github.com/user-attachments/assets/98e3ba80-29f3-415b-9eec-0d51c35b90c9)
+- **OpenClass UI**: represents the interface for students to interact with the app, such as viewing courses, accessing discussions, reading comments, and performing other actions in the application.
+- **OpenClass Business Logic**:  Handles the core functionality and decision-making processes of the app. It processes data inputs (like discussion posts or notes uploads), applies business rules (such as user permissions), and coordinates the flow of information between the UI and the database.
+- **OpenClass DataBase Scheme**:  It organizes and stores the data needed by the application, such as user profiles, course information, discussion posts, and comments. 
+- **Sigarra**: external servers that store information about students' profiles and credentials, which is used by the app to authenticate users.
+
+![Class Diagram ES-Logical Architecture drawio (2)](https://github.com/user-attachments/assets/9a97657f-12a4-45e1-b3f5-465ef01af9a9)
+
 
 
 ### Physical architecture
