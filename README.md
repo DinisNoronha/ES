@@ -202,8 +202,7 @@ Example of _UML deployment diagram_ showing a _deployment view_ of the Eletronic
 This UML diagram represents the physical architecture of the OpenClass application, detailling the interaction between different elements:
 - **Student and Worker Smartphone**: each one runs the OpenClass app, then consequently store some data in local storage and, when opening the app, connect to the **Application Server**;
 - **Application Server**: it hosts the OpenClass UI (User Interface), which has its events that are managed by the Business Local Services, interacting with a Firebase containing all the relevant 
-data for the app and also connecting with the **Sigarra Server**;
-- **Sigarra Server**: used to create the profile of the students with their Sigarra credentials.
+data for the app.
 <br>
 <p align="center">
 <img src="images/PhysicalArchitecture.png" alt="Physical Architecture">
