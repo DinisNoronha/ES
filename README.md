@@ -200,9 +200,8 @@ Example of _UML deployment diagram_ showing a _deployment view_ of the Eletronic
 ![DeploymentView](https://user-images.githubusercontent.com/9655877/160592491-20e85af9-0758-4e1e-a704-0db1be3ee65d.png)
 -->
 This UML diagram represents the physical architecture of the OpenClass application, detailling the interaction between different elements:
-- **Student and Worker Smartphone**: each one runs the OpenClass app, then consequently store some data in local storage and, when opening the app, connect to the **Application Server**;
-- **Application Server**: it hosts the OpenClass UI (User Interface), which has its events that are managed by the Business Local Services, interacting with a Firebase containing all the relevant 
-data for the app.
+- **User Smartphone**: each user runs the OpenClass app, then consequently store some data in local storage and, when opening the app, it contains the application user interface (UI) and its events that are controlled by the Business Local Services, all this done in FlutterFlow and also connected to the firebase in the **Web Server**;
+- **Web Server**: it hosts the firebase that it is utilized in the OpenClass application. 
 <br>
 <p align="center">
 <img src="images/PhysicalArchitecture.png" alt="Physical Architecture">
