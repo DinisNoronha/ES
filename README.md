@@ -184,9 +184,11 @@ Example of _UML package diagram_ showing a _logical view_ of the Eletronic Ticke
 - **OpenClass UI**: represents the interface for students to interact with the app, such as viewing courses, accessing discussions, reading comments, and performing other actions in the application.
 - **OpenClass Business Logic**:  Handles the core functionality and decision-making processes of the app. It processes data inputs (like discussion posts or notes uploads), applies business rules (such as user permissions), and coordinates the flow of information between the UI and the database.
 - **OpenClass DataBase Scheme**:  It organizes and stores the data needed by the application, such as user profiles, course information, discussion posts, and comments. 
-
-![Class Diagram ES-Logical Architecture drawio (1)](https://github.com/user-attachments/assets/97ef3c15-92a2-40d7-8460-89ce7797bf6a)
-
+- **OpenClass FireBase**: Firebase is used for real-time data synchronization, authentication, and hosting. This handle tasks like managing user authentication, real-time updates (e.g., new discussion posts).
+<br>
+<p align="center">
+<img src="images/Class Diagram ES-Logical Architecture.drawio (3).png" alt="Logical Architecture">
+</p>
 
 
 ### Physical architecture
