@@ -152,7 +152,6 @@ Example:
 - **Comment**: Represents a comment made on a note or within a discussion, linked to a student. Comments allow students to provide feedback, ask questions, or contribute to discussions.
 - **Discussion**: A forum-like feature where students discuss topics related to study notes or general subject doubts. Discussions contain multiple comments.
 - **Rating**: Represents an evaluation of a note or discussion by a student, storing a score. This allows users to assess the quality and relevance of content.
-- **Favorite**: Allows students to bookmark notes for easy access.
 
 <p align="center" justify="center">
   <img src="images/DomainModel.png" alt="Domain Model">
@@ -241,7 +240,36 @@ You can find below information and references related with the project managemen
 
 -->
 
+You can find below information and references related with the project management:
+
+* **Backlog management**: Product backlog and Sprint backlog in a [Github Projects board](https://github.com/orgs/LEIC-ES-2024-25/projects/52);
+* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0);
+
+
 ### Sprint 0
+
+> <p align="center">
+> <b>Board at the End of Sprint 0</b><br>
+> </p>
+
+<p align="center" justify="center">
+  <img src="images/Sprint0-end.png" alt="Domain Model">
+</p>
+
+<h3><b>Retrospective</b></h3>
+
+**Did well:**
+- The organization was effective, and we successfully met the deadlines set by each member.
+- We held weekly meetings to discuss progress and improve our workflow.
+
+**Do differently:**
+- We should have defined a structured approach in FlutterFlow from the beginning.
+
+**Puzzles:**
+- The authentication system is still a bit uncertain
+
+**Improvements for the next Sprint:**
+- Establish a clear FlutterFlow structure before starting development.
 
 ### Sprint 1
 
