@@ -210,6 +210,14 @@ This UML diagram represents the physical architecture of the OpenClass applicati
 
 
 ### Vertical prototype
+
+<p align="center">
+  <img src="images/verticalPrototype.png" width="30%">
+  <img src="images/verticalPrototype1.png" width="30%" >
+  <img src="images/verticalPrototype2.png" width="30%" >
+</p>
+
+
 <!--
 To help on validating all the architectural, design and technological decisions made, we usually implement a vertical prototype, a thin vertical slice of the system integrating as much technologies we can.
 
