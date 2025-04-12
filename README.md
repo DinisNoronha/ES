@@ -1,7 +1,4 @@
 <!-- Template file for README.md for LEIC-ES-2023-24 -->
-
-> [!NOTE] In this file, you’ll find the structure you should follow to document your mobile app in the README.md file for LEIC-ES-2024-25. It’s a single file with guidelines. You can add more sections, but for assessment normalisation and automation, include all sections of this template. Your professors will clarify about specificities of your app.
-
 # OpenClass Development Report
 
 Welcome to the documentation pages of OpenClass!
@@ -251,7 +248,7 @@ You can find below information and references related with the project managemen
 You can find below information and references related with the project management:
 
 * **Backlog management**: Product backlog and Sprint backlog in a [Github Projects board](https://github.com/orgs/LEIC-ES-2024-25/projects/52);
-* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0);
+* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0); [Sprint 1](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint1);
 
 
 ### Sprint 0
@@ -280,6 +277,30 @@ You can find below information and references related with the project managemen
 - Establish a clear FlutterFlow structure before starting development.
 
 ### Sprint 1
+
+
+> <p align="center">
+> <b>Board at the End of Sprint 1</b><br>
+> </p>
+
+<p align="center" justify="center">
+  <img src="">
+</p>
+
+<h3><b>Retrospective</b></h3>
+
+**Did well:**
+- We were able to meet the deadline with no setbacks.
+- We held weekly meetings to discuss progress and improve our workflow.
+
+**Do differently:**
+- We should have treated the design of the app with more care.
+
+**Puzzles:**
+- The best layout in order to create the desired design.
+
+**Improvements for the next Sprint:**
+- Try to balance both the design and the functionalities during development.
 
 ### Sprint 2
 
