@@ -253,6 +253,9 @@ You can find below information and references related with the project managemen
   * User story has been implemented;
   * User story passes the provided Acceptance tests;
 
+* **Accepted**
+  * User story implemeted approved by the professor;
+
 You can find below information and references related with the project management:
 
 * **Backlog management**: Product backlog and Sprint backlog in a [Github Projects board](https://github.com/orgs/LEIC-ES-2024-25/projects/52);
