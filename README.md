@@ -3,7 +3,7 @@
 
 Welcome to the documentation pages of OpenClass!
 
-This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _[your product name]_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
+This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about OpenClass, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
 
 * [Business modeling](#Business-Modelling) 
   * [Product Vision](#Product-Vision)
@@ -244,6 +244,14 @@ You can find below information and references related with the project managemen
     * list of a few improvements to implement next Sprint;
 
 -->
+
+# Definitions:
+
+**Done**
+  User story includes a simple mockup;
+  User story provides Acceptance Tests;
+  User story has been implemented;
+  User story passes the provided Acceptance tests;
 
 You can find below information and references related with the project management:
 
