@@ -14,3 +14,4 @@ Sprint 2
 - You can now access other people's profiles as well as their contributions and their favorites;
 - Improved the overall design of all pages, to make them more clean;
 - Created a nav bar and an app bar, to make navigating in the app more clean and simple;
+- Divided the subjects by year and semester, to decluter the screen.
