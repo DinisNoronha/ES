@@ -325,6 +325,29 @@ You can find below information and references related with the project managemen
 
 ### Sprint 2
 
+
+> <p align="center">
+> <b>Board at the Start of Sprint 2</b><br>
+> </p>
+
+<p align="center" justify="center">
+  <img src="images/SprintBacklog1.png"> <br>
+  <img src="images/SprintBacklog2.png">
+</p>
+
+<h3><b>Retrospective</b></h3>
+
+
+
+> <p align="center">
+> <b>Board at the End of Sprint 2</b><br>
+> </p>
+
+<p align="center" justify="center">
+  <img src="images/SprintBacklog4.png"> <br>
+  <img src="images/SprintBacklog3.png">
+</p>
+
 ### Sprint 3
 
 ### Sprint 4
