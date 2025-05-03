@@ -248,7 +248,6 @@ You can find below information and references related with the project managemen
 ### Definitions:
 
 * **Done**
-  * User story includes a simple mockup;
   * User story provides Acceptance Tests;
   * User story has been implemented;
   * User story passes the provided Acceptance tests;
