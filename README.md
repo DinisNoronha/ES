@@ -337,17 +337,16 @@ You can find below information and references related with the project managemen
 <h3><b>Retrospective</b></h3>
 
 **Did well:**
-- The CRUD functionality of the notes are responsive and its design is well done;
+- The CRUD functionality for the notes is responsive, and the overall design is well-executed.
 
 **Do differently:**
-- Try to talk with eachother more, as there was a bit of conflit regarding design;
+- Improve team communication to avoid conflicts, particularly around design decisions.
 
 **Puzzles:**
-- In terms of design, we still don't fully understand how to align certain text and widgets;
+- We’re still facing difficulties aligning certain text and widgets properly within the design.
 
 **Improvements for the next Sprint:**
-- Try to figure out the problems we have regarding text alignment;
-
+- Focus on identifying and resolving the alignment issues affecting text and widgets to enhance visual consistency.
 
 > <p align="center">
 > <b>Board at the End of Sprint 2</b><br>
