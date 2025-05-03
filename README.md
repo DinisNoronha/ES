@@ -331,8 +331,8 @@ You can find below information and references related with the project managemen
 > </p>
 
 <p align="center" justify="center">
-  <img src="images/SprintBacklog1.png"> <br>
-  <img src="images/SprintBacklog2.png">
+  <img src="images/Sprintbacklog1.png"> <br>
+  <img src="images/Sprintbacklog2.png">
 </p>
 
 <h3><b>Retrospective</b></h3>
@@ -344,8 +344,8 @@ You can find below information and references related with the project managemen
 > </p>
 
 <p align="center" justify="center">
-  <img src="images/SprintBacklog4.png"> <br>
-  <img src="images/SprintBacklog3.png">
+  <img src="images/Sprintbacklog4.png"> <br>
+  <img src="images/Sprintbacklog3.png">
 </p>
 
 ### Sprint 3
