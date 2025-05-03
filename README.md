@@ -336,6 +336,17 @@ You can find below information and references related with the project managemen
 
 <h3><b>Retrospective</b></h3>
 
+**Did well:**
+- The CRUD functionality of the notes are responsive and its design is well done;
+
+**Do differently:**
+- Try to talk with eachother more, as there was a bit of conflit regarding design;
+
+**Puzzles:**
+- In terms of design, we still don't fully understand how to align certain text and widgets;
+
+**Improvements for the next Sprint:**
+- Try to figure out the problems we have regarding text alignment;
 
 
 > <p align="center">
