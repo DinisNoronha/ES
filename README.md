@@ -258,7 +258,7 @@ You can find below information and references related with the project managemen
 You can find below information and references related with the project management:
 
 * **Backlog management**: Product backlog and Sprint backlog in a [Github Projects board](https://github.com/orgs/LEIC-ES-2024-25/projects/52);
-* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0); [Sprint 1](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint1);
+* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0); [Sprint 1](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint1);[Sprint2](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint2);
 * **Changelog managment**: The changes made to the app during the sprints can be found here [ChangeLog](https://github.com/LEIC-ES-2024-25/2LEIC15T2/blob/main/CHANGELOG.md)
 
 
