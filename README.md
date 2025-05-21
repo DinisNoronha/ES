@@ -268,84 +268,15 @@ You can find below information and references related with the project managemen
 
 ### Sprint 1
 
-> <p align="center">
-> <b>Board at the Start of Sprint 1</b><br>
-> </p>
-
-<p align="center" justify="center">
-  <img src="images/Inicio-Sprint1.png">
-</p>
-
-<h3><b>Retrospective</b></h3>
-
-**Did well:**
-- We were able to meet the deadline with no setbacks.
-- We held weekly meetings to discuss progress and improve our workflow.
-
-**Do differently:**
-- We should have treated the design of the app with more care.
-
-**Puzzles:**
-- The best layout in order to create the desired design.
-
-**Improvements for the next Sprint:**
-- Try to balance both the design and the functionalities during development.
-
-
-> <p align="center">
-> <b>Board at the End of Sprint 1</b><br>
-> </p>
-
-<p align="center" justify="center">
-  <img src="images/Fim-Sprint1.png">
-</p>
+[Sprint 1](https://github.com/LEIC-ES-2024-25/2LEIC15T2/blob/main/SPRINT1.md)
 
 ### Sprint 2
 
-
-> <p align="center">
-> <b>Board at the Start of Sprint 2</b><br>
-> </p>
-
-<p align="center" justify="center">
-  <img src="images/Sprintbacklog1.png"> <br>
-  <img src="images/Sprintbacklog2.png">
-</p>
-
-<h3><b>Retrospective</b></h3>
-
-**Did well:**
-- The CRUD functionality for the notes is responsive, and the overall design is well-executed.
-
-**Do differently:**
-- Improve team communication to avoid conflicts, particularly around design decisions.
-
-**Puzzles:**
-- We’re still facing difficulties aligning certain text and widgets properly within the design.
-
-**Improvements for the next Sprint:**
-- Focus on identifying and resolving the alignment issues affecting text and widgets to enhance visual consistency.
-
-> <p align="center">
-> <b>Board at the End of Sprint 2</b><br>
-> </p>
-
-<p align="center" justify="center">
-  <img src="images/Sprintbacklog4.png"> <br>
-  <img src="images/Sprintbacklog3.png">
-</p>
-<br>
-<br>
-
-> <p align="center">
-> <b>Happiness meter of Sprint 2</b><br>
-> </p>
-
-<p align="center" justify="center">
-  <img src="images/Happiness_Meter_2.png">
-</p>
+[Sprint 2](https://github.com/LEIC-ES-2024-25/2LEIC15T2/blob/main/SPRINT2.md)
 
 ### Sprint 3
+
+[Sprint 3](https://github.com/LEIC-ES-2024-25/2LEIC15T2/blob/main/SPRINT3.md)
 
 ### Sprint 4
 
