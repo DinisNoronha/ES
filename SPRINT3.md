@@ -20,3 +20,11 @@
 </p>
 <br>
 <br>
+
+ <p align="center">
+ <b>Happiness meter of Sprint 2</b><br>
+ </p>
+
+<p align="center" justify="center">
+  <img src="images/Happiness_Meter_2.png">
+</p>
