@@ -15,3 +15,12 @@ Sprint 2
 - Improved the overall design of all pages, to make them more clean;
 - Created a nav bar and an app bar, to make navigating in the app more clean and simple;
 - Divided the subjects by year and semester, to decluter the screen.
+
+Sprint 3
+
+- Create the "Comments" page, where you can see the comments made about a note;
+- Created the "Discussion" page, where you can see the comments made about a subject;
+- Added the ability to create and delete a comment about a note, in the "Comments" section;
+- Added the ability to create and delete a comment about a discussion, in the "Discussion" section;
+- Improved the overall design of the app, to make it not look as "big" as it looked before;
+- Implemented a search bar for the "Notes", "Contributions" and "Favorites" pages;
