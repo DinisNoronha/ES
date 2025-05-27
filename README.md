@@ -21,7 +21,6 @@ This Software Development Report, tailored for LEIC-ES-2024-25, provides compreh
   * [Sprint 1](#Sprint-1)
   * [Sprint 2](#Sprint-2)
   * [Sprint 3](#Sprint-3)
-  * [Sprint 4](#Sprint-4)
   * [Final Release](#Final-Release)
 
 Contributions are expected to be made exclusively by the initial team, but we may open them to the community, after the course, in all areas and topics: requirements, technologies, development, experimentation, testing, etc.
@@ -258,7 +257,7 @@ You can find below information and references related with the project managemen
 You can find below information and references related with the project management:
 
 * **Backlog management**: Product backlog and Sprint backlog in a [Github Projects board](https://github.com/orgs/LEIC-ES-2024-25/projects/52);
-* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0); [Sprint 1](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint1);[Sprint2](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint2);
+* **Release management**: [Sprint 0](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint0); [Sprint 1](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint1);[Sprint2](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint2);[Sprint3](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/sprint3);[FinalRelease](https://github.com/LEIC-ES-2024-25/2LEIC15T2/releases/tag/finalrelease);
 * **Changelog managment**: The changes made to the app during the sprints can be found here [ChangeLog](https://github.com/LEIC-ES-2024-25/2LEIC15T2/blob/main/CHANGELOG.md)
 
 
@@ -277,7 +276,5 @@ You can find below information and references related with the project managemen
 ### Sprint 3
 
 [Sprint 3](https://github.com/LEIC-ES-2024-25/2LEIC15T2/blob/main/SPRINT3.md)
-
-### Sprint 4
 
 ### Final Release
